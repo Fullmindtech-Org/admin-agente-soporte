@@ -1,7 +1,7 @@
 import axios from 'axios'
 import { useAuth } from './auth'
 
-const API_URL = import.meta.env.VITE_API_URL as string
+const API_URL = import.meta.env.VITE_API_URL as string || "https://soporte-agente.fmtcloud.com.ar"
 
 const api = axios.create({
   baseURL: `${API_URL}/admin`,
